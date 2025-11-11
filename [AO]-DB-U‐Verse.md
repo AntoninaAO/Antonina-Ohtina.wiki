@@ -1,5 +1,9 @@
-**Физическая модель БД платформы U-verse**
+**ER-диаграмма физической модели БД платформы U-verse**
 
+[https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20DB%20U-Verse.png](https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20DB%20U-Verse.png)
+
+
+** **
 [https://www.dbdiagram.io/d/[AO]-DB-U-Verse-69130f786735e111703c2d2a](https://www.dbdiagram.io/d/%5BAO%5D-DB-U-Verse-69130f786735e111703c2d2a)
 
 
