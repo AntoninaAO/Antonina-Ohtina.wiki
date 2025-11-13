@@ -12,5 +12,7 @@
 7. отклонить заявку;
 8. направить заявку на уточнение.
 
+[[AO] UML-Activity диаграмма: Согласование заявки на отказ от прохождение курса](https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20UML-Activity_1_%D0%A1%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D0%B8_%D0%BD%D0%B0_%D0%BE%D1%82%D0%BA%D0%B0%D0%B7.png)
+
 <img width="2161" height="1774" alt="UML-Activity Согласование заявки" src="https://github.com/user-attachments/assets/24cafdc7-0a9f-4826-b57f-75ce2af8a002" />
 
