@@ -1,6 +1,6 @@
 **ER-диаграмма физической модели БД платформы U-verse**
 
-[https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20DB%20U-Verse.png](https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20DB%20U-Verse.png)
+[https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/[AO] ERD_database_U-Verse.png](https://github.com/AntoninaAO/Antonina-Ohtina/blob/main/%5BAO%5D%20ERD_database_U-Verse.png)
 
 
 ** **
